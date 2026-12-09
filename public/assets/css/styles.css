@@ -1,0 +1,62 @@
+/* ScamLens custom styles (extends Bootstrap 5) */
+
+:root {
+    /* Darken secondary/muted text (#4b5563 on white = ~7.5:1 contrast, WCAG AA/AAA safe) */
+    --bs-secondary-color: #4b5563;
+    --bs-secondary-color-rgb: 75, 85, 99;
+}
+
+body {
+    color: #111827;
+}
+
+.footer-link {
+    color: #4b5563;
+    text-decoration: none;
+}
+
+.footer-link:hover,
+.footer-link:focus-visible {
+    color: #111827;
+    text-decoration: underline;
+}
+
+.defanged-url {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    word-break: break-all;
+}
+
+.score-progress {
+    height: 0.9rem;
+}
+
+/* CSP-safe width utilities for the 0-100 score bar (avoids inline style="") */
+.score-pct-0 { width: 0%; }
+.score-pct-5 { width: 5%; }
+.score-pct-10 { width: 10%; }
+.score-pct-15 { width: 15%; }
+.score-pct-20 { width: 20%; }
+.score-pct-25 { width: 25%; }
+.score-pct-30 { width: 30%; }
+.score-pct-35 { width: 35%; }
+.score-pct-40 { width: 40%; }
+.score-pct-45 { width: 45%; }
+.score-pct-50 { width: 50%; }
+.score-pct-55 { width: 55%; }
+.score-pct-60 { width: 60%; }
+.score-pct-65 { width: 65%; }
+.score-pct-70 { width: 70%; }
+.score-pct-75 { width: 75%; }
+.score-pct-80 { width: 80%; }
+.score-pct-85 { width: 85%; }
+.score-pct-90 { width: 90%; }
+.score-pct-95 { width: 95%; }
+.score-pct-100 { width: 100%; }
+
+.how-card {
+    transition: transform 0.15s ease-in-out;
+}
+
+.how-card:hover {
+    transform: translateY(-2px);
+}
